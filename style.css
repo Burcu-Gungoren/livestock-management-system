@@ -1,0 +1,65 @@
+*{
+    box-sizing: border-box;   
+}
+
+body {
+    margin: 0;
+    background-image: url("image/duvar-resimleri-hollandali-inekler.jpg.jpg") ;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+#menu {    
+    height: 80px;
+    background-color: #4CAF50;
+    padding: 0 20px;
+    
+} 
+
+#logo{
+    font-size: 30px;
+    line-height: 80px;
+    color: rgb(224, 218, 127);
+    float: left;
+}
+
+nav{
+    float: right;
+    line-height: 80px;
+}
+
+nav a:link{
+    text-decoration: dashed;
+    margin-right: 25px;
+    color: rgb(224, 218, 127);
+}
+
+nav a:hover{
+    border-bottom: 2px solid rgb(224, 218, 127);
+}
+nav a:visited{
+    text-decoration: dashed;
+    margin-right: 25px;
+    color: rgb(224, 218, 127);
+}
+.ikon{
+    margin-right: 7px;
+    font-size: 16px;
+}
+
+#anasayfa{
+    height: 600px;
+    
+}
+
+#icerik{
+    position: absolute;
+    top: 80%;
+    left: 35%;
+    transform: translate(-50%,-50%);
+    background-color: rgb(245, 245, 245, 0.5);
+    font-size: 20px;
+    
+}
